@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для Даши</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+
+  <main class="app">
+    <!-- Сцена 1 -->
+    <section class="scene active" id="scene1">
+  <div class="word-container">
+    <span id="word"></span>
+  </div>
+</section>
+
+    <!-- Сцена 2 -->
+    <section class="scene" id="scene2">
+      <div class="cat-wrap">
+        <img src="cat.gif" alt="Котик" class="cat-img" />
+      </div>
+    </section>
+
+    <!-- Сцена 3 -->
+    <section class="scene" id="scene3">
+  <div class="card-container" id="card">
+
+    <div class="card-inner">
+
+      <!-- Лицевая сторона -->
+      <div class="card-front">
+        <div class="mini-heart"></div>
+        <div class="hands"></div>
+      </div>
+
+      <!-- Внутри открытки -->
+      <div class="card-back">
+  <div class="message-box">
+    Ты не просто красивая — ты настоящая
+  </div>
+  <div class="photos">
+    <img src="photo1.jpg" />
+    <img src="photo2.jpg" />
+  </div>
+  <button id="restartBtn">Повторить</button>
+</div>
+
+  </div>
+</section>
+
+    <!-- Сцена 4 -->
+    <section class="scene" id="scene4">
+      <div class="final-card">
+        <div class="message-box">
+          Ты не просто красивая, ты настоящая
+        </div>
+
+        <div class="photos">
+          <img src="photo1.jpg" alt="Фото Даши 1" />
+          <img src="photo2.jpg" alt="Фото Даши 2" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
